@@ -1,9 +1,9 @@
-const cacheName = "Innate-Nouns-0.1.0";
+const cacheName = "Innate-Articles-0.1.0";
 const contentToCache = [
-    "Build/nouns.loader.js",
-    "Build/nouns.framework.js",
-    "Build/nouns.data",
-    "Build/nouns.wasm",
+    "Build/articles.loader.js",
+    "Build/articles.framework.js",
+    "Build/articles.data",
+    "Build/articles.wasm",
     "TemplateData/style.css"
 
 ];
